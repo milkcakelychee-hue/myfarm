@@ -1,15 +1,128 @@
 [
- {"key": "sprinkler_tiles", "value": 4, "unit": "tiles", "note": "Sprinkler: tiles watered"},
- {"key": "quality_sprinkler_tiles", "value": 8, "unit": "tiles", "note": "Quality Sprinkler: tiles watered"},
- {"key": "iridium_sprinkler_tiles", "value": 24, "unit": "tiles", "note": "Iridium Sprinkler: tiles watered"},
- {"key": "sprinkler_nozzle_tiles", "value": 8, "unit": "tiles", "note": "Sprinkler + Pressure Nozzle: 3x3 area minus the sprinkler tile"},
- {"key": "quality_sprinkler_nozzle_tiles", "value": 24, "unit": "tiles", "note": "Quality Sprinkler + Pressure Nozzle: 5x5 area minus the sprinkler tile"},
- {"key": "iridium_sprinkler_nozzle_tiles", "value": 48, "unit": "tiles", "note": "Iridium Sprinkler + Pressure Nozzle: 7x7 area minus the sprinkler tile"},
- {"key": "coop_capacity", "value": 4, "unit": "animals", "note": "Coop: animals housed"},
- {"key": "big_coop_capacity", "value": 8, "unit": "animals", "note": "Big Coop: animals housed"},
- {"key": "deluxe_coop_capacity", "value": 12, "unit": "animals", "note": "Deluxe Coop: animals housed"},
- {"key": "barn_capacity", "value": 4, "unit": "animals", "note": "Barn: animals housed"},
- {"key": "big_barn_capacity", "value": 8, "unit": "animals", "note": "Big Barn: animals housed"},
- {"key": "deluxe_barn_capacity", "value": 12, "unit": "animals", "note": "Deluxe Barn: animals housed"},
- {"key": "greenhouse_plots", "value": 120, "unit": "tiles", "note": "Greenhouse soil tiles (occupied by sprinklers + left for plants)"}
+ {
+  "key": "sprinkler_tiles",
+  "value": 4,
+  "unit": "tiles",
+  "note": "Sprinkler: tiles watered"
+ },
+ {
+  "key": "quality_sprinkler_tiles",
+  "value": 8,
+  "unit": "tiles",
+  "note": "Quality Sprinkler: tiles watered"
+ },
+ {
+  "key": "iridium_sprinkler_tiles",
+  "value": 24,
+  "unit": "tiles",
+  "note": "Iridium Sprinkler: tiles watered"
+ },
+ {
+  "key": "sprinkler_nozzle_tiles",
+  "value": 8,
+  "unit": "tiles",
+  "note": "Sprinkler + Pressure Nozzle: 3x3 area minus the sprinkler tile"
+ },
+ {
+  "key": "quality_sprinkler_nozzle_tiles",
+  "value": 24,
+  "unit": "tiles",
+  "note": "Quality Sprinkler + Pressure Nozzle: 5x5 area minus the sprinkler tile"
+ },
+ {
+  "key": "iridium_sprinkler_nozzle_tiles",
+  "value": 48,
+  "unit": "tiles",
+  "note": "Iridium Sprinkler + Pressure Nozzle: 7x7 area minus the sprinkler tile"
+ },
+ {
+  "key": "coop_capacity",
+  "value": 4,
+  "unit": "animals",
+  "note": "Coop: animals housed"
+ },
+ {
+  "key": "big_coop_capacity",
+  "value": 8,
+  "unit": "animals",
+  "note": "Big Coop: animals housed"
+ },
+ {
+  "key": "deluxe_coop_capacity",
+  "value": 12,
+  "unit": "animals",
+  "note": "Deluxe Coop: animals housed"
+ },
+ {
+  "key": "barn_capacity",
+  "value": 4,
+  "unit": "animals",
+  "note": "Barn: animals housed"
+ },
+ {
+  "key": "big_barn_capacity",
+  "value": 8,
+  "unit": "animals",
+  "note": "Big Barn: animals housed"
+ },
+ {
+  "key": "deluxe_barn_capacity",
+  "value": 12,
+  "unit": "animals",
+  "note": "Deluxe Barn: animals housed"
+ },
+ {
+  "key": "greenhouse_plots",
+  "value": 120,
+  "unit": "tiles",
+  "note": "Greenhouse soil tiles (occupied by sprinklers + left for plants)"
+ },
+ {
+  "key": "animal_friendship_max",
+  "value": 1000,
+  "unit": "points",
+  "note": "Farm animal max friendship"
+ },
+ {
+  "key": "animal_mood_max",
+  "value": 255,
+  "unit": "points",
+  "note": "Animal mood range 0-255"
+ },
+ {
+  "key": "animal_mood_high_threshold",
+  "value": 200,
+  "unit": "points",
+  "note": "Mood above this: mood modifier 1.5"
+ },
+ {
+  "key": "animal_mood_high_modifier",
+  "value": 1.5,
+  "unit": "x",
+  "note": "Mood modifier when mood > 200"
+ },
+ {
+  "key": "animal_large_min_friendship",
+  "value": 200,
+  "unit": "points",
+  "note": "Min friendship for Large egg/milk"
+ },
+ {
+  "key": "animal_large_divisor",
+  "value": 1200,
+  "unit": "",
+  "note": "Large chance = (friendship + mood*modifier)/1200"
+ },
+ {
+  "key": "animal_deluxe_divisor_duck",
+  "value": 4750,
+  "unit": "",
+  "note": "Duck Feather chance = (friendship + mood*modifier)/4750 + daily luck"
+ },
+ {
+  "key": "animal_deluxe_divisor_rabbit",
+  "value": 5000,
+  "unit": "",
+  "note": "Rabbit's Foot chance = (friendship + mood*modifier)/5000 + daily luck"
+ }
 ]

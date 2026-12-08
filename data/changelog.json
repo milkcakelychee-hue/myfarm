@@ -83,5 +83,10 @@
   "at": "2026-11-28",
   "round": "2-full",
   "summary": "recipe.unlock keeps the skill level: '{{Name|Farming Skill Icon|...|Level 8}}' now imports as 'Farming Level 8' (was 'Farming Skill Icon'). import_crafting.py unlock_text(). No schema change."
+ },
+ {
+  "at": "2026-12-08",
+  "round": "animal-deluxe",
+  "summary": "game_constant: deluxe/large produce chance formula from wiki Animals (friendship max 1000, mood max 255, mood>200 modifier 1.5, large divisor 1200 min friendship 200, duck 4750, rabbit 5000 + daily luck)."
  }
 ]
