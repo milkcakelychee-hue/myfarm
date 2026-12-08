@@ -20,5 +20,8 @@
  {"key": "gift_points_like", "value": 45, "unit": "points", "note": "Friendship points for a liked gift on a normal day (no Friendship 101)"},
  {"key": "gift_points_neutral", "value": 20, "unit": "points", "note": "Friendship points for a neutrald gift on a normal day (no Friendship 101)"},
  {"key": "gift_points_dislike", "value": -20, "unit": "points", "note": "Friendship points for a disliked gift on a normal day (no Friendship 101)"},
- {"key": "gift_points_hate", "value": -40, "unit": "points", "note": "Friendship points for a hated gift on a normal day (no Friendship 101)"}
+ {"key": "gift_points_hate", "value": -40, "unit": "points", "note": "Friendship points for a hated gift on a normal day (no Friendship 101)"},
+ {"key": "speed_gro_growth_pct", "value": 10, "unit": "%", "note": "Speed-Gro: crop growth time reduced by this % (additive with Agriculturist)"},
+ {"key": "speed_gro_deluxe_growth_pct", "value": 25, "unit": "%", "note": "Deluxe Speed-Gro: growth time reduced by this %"},
+ {"key": "speed_gro_hyper_growth_pct", "value": 33, "unit": "%", "note": "Hyper Speed-Gro: growth time reduced by this %"}
 ]
